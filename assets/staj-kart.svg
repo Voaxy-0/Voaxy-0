@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="270" viewBox="0 0 440 270">
+  <style>
+    text { font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace; font-size: 13px; fill: #efe6f5; }
+    .led { animation: ld 1.4s ease-in-out infinite; }
+    @keyframes ld { 50% { opacity: .25; } }
+  </style>
+  <rect x=".5" y=".5" width="439" height="269" rx="14" fill="#1d1228" stroke="#3b2a4f"/>
+  <text x="40" y="38" style="fill:#9c8aab;font-size:11px;letter-spacing:2px">STAJ · SİSTEM YÖNETİMİ</text>
+  <rect x="40" y="60" width="150" height="36" rx="6" fill="#2b1b3a" stroke="#3b2a4f"/><circle class="led" cx="58" cy="78" r="4" fill="#7ee787" style="animation-delay:0.0s"/><rect x="72" y="74" width="90" height="6" rx="3" fill="#b48ad0" opacity=".6"/><rect x="40" y="106" width="150" height="36" rx="6" fill="#2b1b3a" stroke="#3b2a4f"/><circle class="led" cx="58" cy="124" r="4" fill="#7ee787" style="animation-delay:0.4s"/><rect x="72" y="120" width="78" height="6" rx="3" fill="#b48ad0" opacity=".6"/><rect x="40" y="152" width="150" height="36" rx="6" fill="#2b1b3a" stroke="#3b2a4f"/><circle class="led" cx="58" cy="170" r="4" fill="#7ee787" style="animation-delay:0.8s"/><rect x="72" y="166" width="66" height="6" rx="3" fill="#b48ad0" opacity=".6"/><rect x="40" y="198" width="150" height="36" rx="6" fill="#2b1b3a" stroke="#3b2a4f"/><circle class="led" cx="58" cy="216" r="4" fill="#7ee787" style="animation-delay:1.2s"/><rect x="72" y="212" width="54" height="6" rx="3" fill="#b48ad0" opacity=".6"/>
+  <text x="214" y="82" style="fill:#f07a2a">$ systemctl status</text>
+  <text x="214" y="106" style="fill:#7ee787">● moodle-4.5  active</text>
+  <text x="214" y="130" style="fill:#7ee787">● düğüm-2      active</text>
+  <text x="214" y="154" style="fill:#7ee787">● ollama      active</text>
+  <text x="214" y="190" style="fill:#f07a2a">$ uptime</text>
+  <text x="214" y="214" style="fill:#f3d9a4">yüksek erişilebilirlik</text>
+</svg>
