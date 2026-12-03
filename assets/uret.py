@@ -146,29 +146,3 @@ terminal = f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" 
 (D / "idcard.svg").write_text(kimlik, encoding="utf-8")
 (D / "terminal.svg").write_text(terminal, encoding="utf-8")
 print("tamam:", [p.name for p in D.glob("*.svg")])
-
-# Staj projesi kartı: küçük bir sunucu dolabı + terminal satırları
-raf = "".join(
-    f'<rect x="40" y="{60 + i * 46}" width="150" height="36" rx="6" fill="#2b1b3a" stroke="{KENAR}"/>'
-    f'<circle class="led" cx="58" cy="{78 + i * 46}" r="4" fill="{YESIL}" style="animation-delay:{i * .4:.1f}s"/>'
-    f'<rect x="72" y="{74 + i * 46}" width="{90 - i * 12}" height="6" rx="3" fill="{LILA}" opacity=".6"/>'
-    for i in range(4))
-staj = f'''<svg xmlns="http://www.w3.org/2000/svg" width="440" height="270" viewBox="0 0 440 270">
-  <style>
-    text {{ font-family: {MONO}; font-size: 13px; fill: {YAZI}; }}
-    .led {{ animation: ld 1.4s ease-in-out infinite; }}
-    @keyframes ld {{ 50% {{ opacity: .25; }} }}
-  </style>
-  <rect x=".5" y=".5" width="439" height="269" rx="14" fill="{PANEL}" stroke="{KENAR}"/>
-  <text x="40" y="38" style="fill:{SOLUK};font-size:11px;letter-spacing:2px">STAJ · SİSTEM YÖNETİMİ</text>
-  {raf}
-  <text x="214" y="82" style="fill:{TURUNCU}">$ systemctl status</text>
-  <text x="214" y="106" style="fill:{YESIL}">● moodle-4.5  active</text>
-  <text x="214" y="130" style="fill:{YESIL}">● düğüm-2      active</text>
-  <text x="214" y="154" style="fill:{YESIL}">● ollama      active</text>
-  <text x="214" y="190" style="fill:{TURUNCU}">$ uptime</text>
-  <text x="214" y="214" style="fill:{KREM}">yüksek erişilebilirlik</text>
-</svg>
-'''
-(D / "staj-kart.svg").write_text(staj, encoding="utf-8")
-print("staj-kart.svg")

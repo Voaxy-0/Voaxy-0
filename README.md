@@ -23,9 +23,6 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Voaxy-0/happy-cat-qr-menu">
-        <img src="https://raw.githubusercontent.com/Voaxy-0/happy-cat-qr-menu/main/docs/ekran/2-urunler.jpg" width="100%" alt="Happy Cat QR menü" />
-      </a>
       <h4><a href="https://github.com/Voaxy-0/happy-cat-qr-menu">🐾 happy-cat-qr-menu</a></h4>
       Bir kafe için fotoğraflı QR menü: kedi Paşa'nın burç ve keyfe göre önerisi, pati eşleştirme oyunu,
       menü yönetimi ve sıkı CSP'li güvenli yayın.<br/><br/>
@@ -34,9 +31,6 @@
       <a href="https://happycatcoffee.online"><img src="https://img.shields.io/badge/canl%C4%B1-happycatcoffee.online-f07a2a?style=flat-square&labelColor=150d1d" alt="canlı site" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Voaxy-0/Stajda-yaptiklarim">
-        <img src="assets/staj-kart.svg" width="100%" alt="Stajda yaptıklarım" />
-      </a>
       <h4><a href="https://github.com/Voaxy-0/Stajda-yaptiklarim">🛠️ Stajda-yaptiklarim</a></h4>
       Yüksek erişilebilirlikli Moodle 4.5 altyapısı kurulumu, yapay zekâ (Ollama) entegrasyonu
       ve sistem yönetimi.<br/><br/>
